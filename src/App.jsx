@@ -67,6 +67,8 @@ const projects = [
     stack: ["HTML", "CSS", "JavaScript", "Tailwind CSS", "Netlify"],
     art: "sportswear",
     theme: "project-lime",
+    image: "/projects/mens-sportswear.png",
+    imagePosition: "center 42%",
     github: GITHUB,
     live: "https://mens-spoartwear.netlify.app/",
   },
@@ -78,8 +80,10 @@ const projects = [
     stack: ["HTML", "CSS", "JavaScript", "Micro-Animations", "Netlify"],
     art: "teachers",
     theme: "project-violet",
+    image: "/projects/teachers-day.png",
+    imagePosition: "center 38%",
     github: GITHUB,
-    live: "https://eachersday-surprice.netlify.app/",
+    live: "https://teachersday-surprice.netlify.app/",
   },
   {
     title: "Agri Smart Farming",
@@ -89,6 +93,8 @@ const projects = [
     stack: ["React.js", "Tailwind CSS", "AI Agriculture", "REST APIs", "Netlify"],
     art: "agri",
     theme: "project-sage",
+    image: "/projects/agri-smart-farming.png",
+    imagePosition: "center",
     github: GITHUB,
     live: "https://agri-smartforming.netlify.app/",
   },
@@ -100,6 +106,8 @@ const projects = [
     stack: ["JavaScript", "React", "CSS3", "Responsive UI", "Netlify"],
     art: "mochi",
     theme: "project-field",
+    image: "/projects/starlit-mochi.png",
+    imagePosition: "center",
     github: GITHUB,
     live: "https://starlit-mochi-0eb160.netlify.app/",
   },
@@ -111,6 +119,8 @@ const projects = [
     stack: ["Python", "Machine Learning", "CNN Models", "Prediction Systems"],
     art: "ai",
     theme: "project-field",
+    image: "/projects/ai-crop-disease.jpg",
+    imagePosition: "center",
     github: GITHUB,
     live: "",
   },
@@ -122,6 +132,8 @@ const projects = [
     stack: ["Flask", "React.js", "REST APIs", "JWT Authentication", "MySQL"],
     art: "task",
     theme: "project-lime",
+    image: "/projects/secure-task-flow.jpg",
+    imagePosition: "center",
     github: GITHUB,
     live: "",
   },
@@ -133,6 +145,8 @@ const projects = [
     stack: ["Web Application", "UI / UX", "Vercel"],
     art: "placement",
     theme: "project-sage",
+    image: "/projects/ait-placement.png",
+    imagePosition: "top center",
     github: GITHUB,
     live: "https://aitplacement.vercel.app/",
   },
@@ -144,6 +158,8 @@ const projects = [
     stack: ["Web Development", "Collaboration", "Realtime"],
     art: "collab",
     theme: "project-violet",
+    image: "/projects/realtime-code-collab.jpg",
+    imagePosition: "center",
     github: GITHUB,
     live: "",
   },
@@ -641,7 +657,7 @@ function PortfolioAssistant() {
     if (/intern|experience|company/.test(q))
       return "Naveen has completed two internships: 4-month Python Intern at Sparkout Tech Solutions (Python & backend development, REST APIs) and 1-month Full Stack Intern at Cognifyz Technologies (full-stack web applications).";
     if (/live|deployed|link|url|netlify/.test(q))
-      return "Naveen has 4 live deployed web apps on Netlify: 1) Men's Sportswear (https://mens-spoartwear.netlify.app/), 2) Teachers' Day Surprise (https://eachersday-surprice.netlify.app/), 3) Agri Smart Farming (https://agri-smartforming.netlify.app/), and 4) Starlit Mochi (https://starlit-mochi-0eb160.netlify.app/). Plus AIT Placement on Vercel.";
+      return "Naveen has 4 live deployed web apps on Netlify: 1) Men's Sportswear (https://mens-spoartwear.netlify.app/), 2) Teachers' Day Surprise (https://teachersday-surprice.netlify.app/), 3) Agri Smart Farming (https://agri-smartforming.netlify.app/), and 4) Starlit Mochi (https://starlit-mochi-0eb160.netlify.app/). Plus AIT Placement on Vercel.";
     if (/project|build|work/.test(q))
       return "Naveen's verified resume projects include: Men's Sportswear (Live Netlify), Teachers' Day Surprise (Live Netlify), Agri Smart Farming (Live Netlify), Starlit Mochi (Live Netlify), AI Crop Disease Prediction (CNN Models), and Secure Task Flow (JWT & Flask).";
     if (/research|patent|harvest|paper/.test(q))

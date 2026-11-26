@@ -5,7 +5,7 @@ A modern, responsive React + Vite portfolio featuring an interactive 3D AI Image
 ## 🚀 Live Projects Featured
 
 - **Men’s Sportswear Website** — [Live Netlify Demo](https://mens-spoartwear.netlify.app/)
-- **Teachers’ Day Surprise Website** — [Live Netlify Demo](https://eachersday-surprice.netlify.app/)
+- **Teachers’ Day Surprise Website** — [Live Netlify Demo](https://teachersday-surprice.netlify.app/)
 - **Agri Smart Farming** — [Live Netlify Demo](https://agri-smartforming.netlify.app/)
 - **Starlit Mochi Website** — [Live Netlify Demo](https://starlit-mochi-0eb160.netlify.app/)
 - **AIT Placement Platform** — [Live Vercel Demo](https://aitplacement.vercel.app/)

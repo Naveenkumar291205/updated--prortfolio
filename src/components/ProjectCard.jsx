@@ -1,8 +1,12 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, ExternalLink, HeartPulse, Flower2, Music, Brain, Timer, Utensils, ShieldCheck, Users, ShoppingBag, Sparkles, Star } from "lucide-react";
 import { Github } from "./Icons.jsx";
 
 export default function ProjectCard({ project, index }) {
+  const [imgError, setImgError] = useState(false);
+  const hasImage = Boolean(project.image && !imgError);
+
   return (
     <motion.article
       className={`project-card ${project.theme}`}
@@ -12,7 +16,7 @@ export default function ProjectCard({ project, index }) {
       transition={{ duration: 0.65, delay: (index % 2) * 0.1 }}
     >
       <a
-        className="project-art"
+        className={`project-art${hasImage ? " has-image" : ""}`}
         href={project.live || project.github}
         target="_blank"
         rel="noreferrer"
@@ -21,7 +25,25 @@ export default function ProjectCard({ project, index }) {
         <div className="art-grain" />
         <span className="art-index">{String(index + 1).padStart(2, "0")} / SELECTED WORK</span>
 
-        {/* ── Men's Sportswear (Live Netlify) ── */}
+        {hasImage ? (
+          <>
+            <img
+              src={project.image}
+              alt={`${project.title} preview`}
+              className="project-preview-img"
+              style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
+              loading={index === 0 ? "eager" : "lazy"}
+              onError={() => setImgError(true)}
+            />
+            <div className="project-art-scrim" aria-hidden="true" />
+            <span className="project-preview-badge">
+              <i aria-hidden="true" />
+              {project.live ? "LIVE SITE" : "UI SHOWCASE"}
+            </span>
+          </>
+        ) : (
+          <>
+            {/* ── Men's Sportswear (Live Netlify) ── */}
         {project.art === "sportswear" && (
           <div className="sportswear-art">
             <div className="art-kicker-tag"><ShoppingBag size={13}/> LIVE NETLIFY APP</div>
@@ -154,6 +176,8 @@ export default function ProjectCard({ project, index }) {
             <small>DEVELOPER WORKSPACE</small>
             <h3>Build<br/>together.</h3>
           </div>
+        )}
+          </>
         )}
 
         <span className="art-open"><ArrowUpRight size={20}/></span>
